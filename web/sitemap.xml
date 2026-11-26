@@ -3,10 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://isa-afp.org/entries/index.json</loc>
-    <lastmod>2026-11-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/</loc>
-    <lastmod>2026-11-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://isa-afp.org/entries/Lexicographic_BFS.html</loc>
+    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/entries/TIGER_Lexer_Parser.html</loc>
     <lastmod>2026-11-13T00:00:00+00:00</lastmod>
@@ -17820,6 +17823,8 @@
     <loc>https://isa-afp.org/thys/Levy_Prokhorov_Metric/Prokhorov_Theorem.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Levy_Prokhorov_Metric/Space_of_Finite_Measures.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lexicographic_BFS/Lexicographic_BFS.html</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/connor/</loc>
   </url><url>

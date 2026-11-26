@@ -1,5 +1,34 @@
 [
  {
+  "abstract": "Despite widespread use of the lexicographic breadth-first search graph ordering algorithm, the literature lacks a complete proof characterizing its output. We verify that the standard characterization provides a sound and complete specification. Our approach introduces a binary reformulation of the label function, exposing intermediate states and enabling proof through monadic refinement.",
+  "authors": [
+   "Thomas Holme Surlykke",
+   "Dmitriy Traytel"
+  ],
+  "date": "2026-11-18",
+  "link": "../entries/Lexicographic_BFS.html",
+  "permalink": "https://isa-afp.org/entries/Lexicographic_BFS.html",
+  "related": [
+   {
+    "doi": "10.1137/0205021"
+   },
+   {
+    "doi": "10.1007/978-3-540-30559-0_1"
+   }
+  ],
+  "shortname": "Lexicographic_BFS",
+  "title": "Formalization of Lexicographic Breadth-First Search",
+  "topic_links": [
+   "../topics/computer-science/algorithms/",
+   "../topics/computer-science/algorithms/graph/"
+  ],
+  "topics": [
+   "Computer science/Algorithms",
+   "Computer science/Algorithms/Graph"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "Two definitional packages for Isabelle/HOL that turn the source text of a language into verified values: The command \\textbf{lexer} elaborates a flex-style specification, with modes, longest match and rule priority, into an inductive lexing judgment and an executable lexer on precomputed DFA tables. The command \\textbf{grammar} elaborates an indentation-sensitive context-free grammar with semantic actions into a grammar specification, decoders from parse trees to the values of the semantic actions and an inductive relation. The related command \\textbf{parser} emits an executable LR parser for it. Both executable constants for lexing and parsing are proved sound and complete with respect to their specifications. The parser completeness, and with it the unambiguity of the grammar, follows from an LALR conflict analysis that the command carries out by evaluation.",
   "authors": [
    "Basil Fürer",

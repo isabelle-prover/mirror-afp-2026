@@ -1404,8 +1404,8 @@
  },
  {
   "emails": [
-   "eyJ1c2VyIjpbInRyYXl0ZWwiXSwiaG9zdCI6WyJpbiIsInR1bSIsImRlIl19",
-   "eyJ1c2VyIjpbInRyYXl0ZWwiXSwiaG9zdCI6WyJkaSIsImt1IiwiZGsiXX0="
+   "eyJ1c2VyIjpbInRyYXl0ZWwiXSwiaG9zdCI6WyJkaSIsImt1IiwiZGsiXX0=",
+   "eyJ1c2VyIjpbInRyYXl0ZWwiXSwiaG9zdCI6WyJpbiIsInR1bSIsImRlIl19"
   ],
   "homepages": [
    "https://traytel.bitbucket.io/"

@@ -4,6 +4,14 @@
     <title>Computer science/Algorithms/Graph</title>
     <link>https://isa-afp.org/topics/computer-science/algorithms/graph/</link>
     <description>AFP entries in Graph</description><item>
+  <title>Formalization of Lexicographic Breadth-First Search</title>
+  <link>https://isa-afp.org/entries/Lexicographic_BFS.html</link>
+  <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+  <description>Formalization of Lexicographic Breadth-First Search in the AFP</description>
+    <category>Computer science/Algorithms</category>
+    <category>Computer science/Algorithms/Graph</category>
+</item>
+<item>
   <title>A Formal Counterexample to the Cost-Preserving Single-Source Unsplittable Flow Conjecture</title>
   <link>https://isa-afp.org/entries/Dinitz_Garg_Goemans_Counterexample.html</link>
   <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
