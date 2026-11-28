@@ -4603,13 +4603,11 @@ name = "Christian Pardillo-Laursen"
 
 [laursen.emails.laursen_email]
 user = [
-  "christian",
-  "laursen",
+  "christiansfd",
 ]
 host = [
-  "york",
-  "ac",
-  "uk",
+  "gmail",
+  "com",
 ]
 
 [laursen.homepages]
