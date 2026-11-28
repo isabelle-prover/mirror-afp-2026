@@ -3,10 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://isa-afp.org/entries/index.json</loc>
-    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/</loc>
-    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://isa-afp.org/entries/Brownian_Motion.html</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/entries/Lexicographic_BFS.html</loc>
     <lastmod>2026-11-18T00:00:00+00:00</lastmod>
@@ -5661,6 +5664,16 @@
     <loc>https://isa-afp.org/thys/Broadcast_Psi/Sim_Struct_Cong.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Broadcast_Psi/Simulation.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Brownian_Motion/Brownian_Motion.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Brownian_Motion/Euclidean_Brownian_Motion.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Brownian_Motion/Gaussian_Finite_Dimensional.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Brownian_Motion/Gaussian_Increments.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Brownian_Motion/Gaussian_Process.html</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/langenstein/</loc>
   </url><url>

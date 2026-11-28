@@ -1,5 +1,27 @@
 [
  {
+  "abstract": " Brownian motion is a mathematical model of continuous random movement. It starts at zero, has independent changes over disjoint time intervals, and the change over an interval of length \\(t\\) has a centred normal distribution with variance \\(t\\). It is a fundamental example of a continuous-time stochastic process. In this work, we construct Brownian motion in Isabelle/HOL. We first build consistent Gaussian joint distributions for its values at any finite collection of times and use them to obtain a Gaussian process. We then apply the AFP formalisation of the Kolmogorov\u0026ndash;Chentsov theorem to construct a continuous modification of this process and prove that it starts at zero and has the required independent normal increments. In fact, its paths satisfy a stronger local H\u0026ouml;lder-continuity property. We also construct Brownian motion in arbitrary finite-dimensional Euclidean spaces from independent coordinate processes, proving path continuity and independent centred multivariate-normal increments with covariance proportional to the elapsed time. Finally, for the real-valued process, we show that rescaling time by \\(c\u0026gt;0\\) and space by \\(1/\\sqrt{c}\\) leaves the distribution of the entire process unchanged. ",
+  "authors": [
+   "Simon Foster",
+   "Christian Pardillo-Laursen"
+  ],
+  "date": "2026-11-26",
+  "link": "../entries/Brownian_Motion.html",
+  "permalink": "https://isa-afp.org/entries/Brownian_Motion.html",
+  "related": [],
+  "shortname": "Brownian_Motion",
+  "title": "Brownian Motion",
+  "topic_links": [
+   "../topics/mathematics/probability-theory/",
+   "../topics/mathematics/measure-and-integration/"
+  ],
+  "topics": [
+   "Mathematics/Probability theory",
+   "Mathematics/Measure and integration"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "Despite widespread use of the lexicographic breadth-first search graph ordering algorithm, the literature lacks a complete proof characterizing its output. We verify that the standard characterization provides a sound and complete specification. Our approach introduces a binary reformulation of the label function, exposing intermediate states and enabling proof through monadic refinement.",
   "authors": [
    "Thomas Holme Surlykke",
