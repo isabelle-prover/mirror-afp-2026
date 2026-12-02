@@ -3,10 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://isa-afp.org/entries/index.json</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://isa-afp.org/entries/Term_Indexing.html</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/entries/Brownian_Motion.html</loc>
     <lastmod>2026-11-26T00:00:00+00:00</lastmod>
@@ -19321,6 +19324,8 @@
   </url><url>
     <loc>https://isa-afp.org/thys/Modular_Forms/Serre_Derivative.html</loc>
   </url><url>
+    <loc>https://isa-afp.org/authors/chaabani/</loc>
+  </url><url>
     <loc>https://isa-afp.org/authors/abdulaziz/</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Monad_Memo_DP/All_Examples.html</loc>
@@ -25453,6 +25458,14 @@
     <loc>https://isa-afp.org/thys/Taylor_Models/Taylor_Models_Misc.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Teichmuller_Tukey_Lemma/Teichmuller_Tukey_Lemma.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Term_Indexing/Discrimination_Tree.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Term_Indexing/Linear_Unification.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Term_Indexing/Path_Indexing.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Term_Indexing/Update_Map_Entries.html</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/stuebinger/</loc>
   </url><url>

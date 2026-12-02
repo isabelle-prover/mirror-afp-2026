@@ -4,6 +4,13 @@
     <title>Archive of Formal Proofs</title>
     <link>https://isa-afp.org/</link>
     <description>Formal developments in the AFP</description><item>
+  <title>Term Indexing</title>
+  <link>https://isa-afp.org/entries/Term_Indexing.html</link>
+  <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+  <description>Term Indexing in the AFP</description>
+    <category>Computer science/Algorithms</category>
+</item>
+<item>
   <title>Brownian Motion</title>
   <link>https://isa-afp.org/entries/Brownian_Motion.html</link>
   <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>

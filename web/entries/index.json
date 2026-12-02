@@ -1,5 +1,29 @@
 [
  {
+  "abstract": "We formalize two data structures for term indexing: discrimination trees, and path indexing. Each indexing structure is equipped with insertion and removal operations, as well as query operations, allowing for retrieval of variants and generalizations of a given query term, and in the case of the path indexing data structure, retrieval of instances and unifiable terms, under an overapproximate unification condition (linear unification). This formalization uses the definition of first-order terms provided by Sternagel et al. The formalization of the algorithms is based on their presentation in the Handbook of Automated Reasoning, and adds formal invariants and correctness arguments.  Details of the formalization of the path indexing structure and algorithms have been published in the proceedings of CADE 30, while the formalization of discrimination trees is an hitherto unpublished extension of that work.",
+  "authors": [
+   "Mohamed Chaabani",
+   "Simon Robillard"
+  ],
+  "date": "2026-11-27",
+  "link": "../entries/Term_Indexing.html",
+  "permalink": "https://isa-afp.org/entries/Term_Indexing.html",
+  "related": [
+   {
+    "doi": "10.1007/978-3-031-99984-0_14"
+   }
+  ],
+  "shortname": "Term_Indexing",
+  "title": "Term Indexing",
+  "topic_links": [
+   "../topics/computer-science/algorithms/"
+  ],
+  "topics": [
+   "Computer science/Algorithms"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": " Brownian motion is a mathematical model of continuous random movement. It starts at zero, has independent changes over disjoint time intervals, and the change over an interval of length \\(t\\) has a centred normal distribution with variance \\(t\\). It is a fundamental example of a continuous-time stochastic process. In this work, we construct Brownian motion in Isabelle/HOL. We first build consistent Gaussian joint distributions for its values at any finite collection of times and use them to obtain a Gaussian process. We then apply the AFP formalisation of the Kolmogorov\u0026ndash;Chentsov theorem to construct a continuous modification of this process and prove that it starts at zero and has the required independent normal increments. In fact, its paths satisfy a stronger local H\u0026ouml;lder-continuity property. We also construct Brownian motion in arbitrary finite-dimensional Euclidean spaces from independent coordinate processes, proving path continuity and independent centred multivariate-normal increments with covariance proportional to the elapsed time. Finally, for the real-valued process, we show that rescaling time by \\(c\u0026gt;0\\) and space by \\(1/\\sqrt{c}\\) leaves the distribution of the entire process unchanged. ",
   "authors": [
    "Simon Foster",
