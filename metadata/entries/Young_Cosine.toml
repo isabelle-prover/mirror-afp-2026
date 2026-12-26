@@ -1,0 +1,29 @@
+title = "Young's Inequality for Cosine Sums"
+date = 2026-10-27
+topics = [
+  "Mathematics/Analysis",
+]
+abstract = "W. H. Young proved in 1913 that the partial sums of the cosine series $\\sum_{k \\ge 1} \\cos(kx)/k$ are bounded below by $-1$. We formalize this inequality: for every $n$ and every real $x$, $\\sum_{k=1}^{n} \\cos(kx)/k \\ge -1$. The proof takes a global minimum of the sum on $[0, 2\\pi]$ and, at an interior critical point, uses either the induction hypothesis or a double Abel summation with convex coefficients. This inequality should not be confused with Young's integral inequality for increasing functions, which is also formalized in the AFP."
+license = "bsd"
+note = ""
+creation_note = "The Isabelle proofs and the text of the document were developed with the assistance of generative AI systems; the author checked them."
+
+[authors]
+
+[authors.marin]
+email = "marin_email"
+
+[contributors]
+
+[notify]
+marin = "marin_email"
+
+[history]
+
+[extra]
+
+[related]
+dois = [
+  "10.1112/plms/s2-11.1.357",
+]
+pubs = []
