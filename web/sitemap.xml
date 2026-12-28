@@ -3,10 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://isa-afp.org/entries/index.json</loc>
-    <lastmod>2026-12-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/</loc>
-    <lastmod>2026-12-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://isa-afp.org/entries/Bruck_Ryser_Chowla.html</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/entries/Schur_Number_Four.html</loc>
     <lastmod>2026-12-23T00:00:00+00:00</lastmod>
@@ -5754,6 +5757,30 @@
   </url><url>
     <loc>https://isa-afp.org/thys/Brownian_Motion/Gaussian_Process.html</loc>
   </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Elimination.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Elimination_Step.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Even.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Four_Squares.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Minus.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Minus_Forms.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Plus.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Plus_Forms.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Quadratic_Forms.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Reconstruction.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/BRC_Substitution.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Bruck_Ryser_Chowla/Bruck_Ryser_Chowla.html</loc>
+  </url><url>
     <loc>https://isa-afp.org/authors/langenstein/</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/philipp/</loc>
@@ -8445,6 +8472,8 @@
     <loc>https://isa-afp.org/thys/Coupledsim_Contrasim/Weak_Relations.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Coupledsim_Contrasim/Weak_Transition_Systems.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/authors/feinstein/</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/CRDT/Convergence.html</loc>
   </url><url>

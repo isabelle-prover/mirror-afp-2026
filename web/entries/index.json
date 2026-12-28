@@ -1,5 +1,24 @@
 [
  {
+  "abstract": "This entry formalizes the Bruck--Ryser--Chowla theorem for symmetric balanced incomplete block designs. For even order, it proves that the difference between the block size and the index is a perfect square. For odd order, it establishes the existence of a nontrivial integral solution to the associated quadratic equation. The proof proceeds from the incidence-matrix identity, applies a four-square change of variables, uses rational diagonal elimination in the two congruence classes modulo four, and clears denominators to obtain integer solutions.",
+  "authors": [
+   "Craig Feinstein"
+  ],
+  "date": "2026-12-27",
+  "link": "../entries/Bruck_Ryser_Chowla.html",
+  "permalink": "https://isa-afp.org/entries/Bruck_Ryser_Chowla.html",
+  "related": [],
+  "shortname": "Bruck_Ryser_Chowla",
+  "title": "The Bruck-Ryser-Chowla Theorem",
+  "topic_links": [
+   "../topics/mathematics/combinatorics/"
+  ],
+  "topics": [
+   "Mathematics/Combinatorics"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "We prove in Isabelle/HOL that the Schur number \\(S(4)\\) is 44: \\(\\{1,\\dots,44\\}\\) has a 4-colouring without monochromatic solutions of \\(a+b=c\\), and \\(\\{1,\\dots,45\\}\\) has none. The statement is about colourings. A colour symmetry, proved in HOL, reduces the upper bound to four cases; each is encoded by explicit instances of three facts about the colouring, refuted by a SAT solver, and its LRAT proof is replayed by the Isabelle kernel. The replay method is part of the entry: it accepts RUP steps only, turns each into a resolution chain and replays them forwards, dropping every clause theorem after its last use.  No oracle is used and the lower bound is a witness checked by evaluation.",
   "authors": [
    "Carles Marín"

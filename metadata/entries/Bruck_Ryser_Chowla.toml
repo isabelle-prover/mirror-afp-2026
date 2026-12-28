@@ -1,0 +1,36 @@
+title = "The Bruck-Ryser-Chowla Theorem"
+date = 2026-12-27
+topics = [
+  "Mathematics/Combinatorics",
+]
+abstract = "This entry formalizes the Bruck--Ryser--Chowla theorem for symmetric balanced incomplete block designs. For even order, it proves that the difference between the block size and the index is a perfect square. For odd order, it establishes the existence of a nontrivial integral solution to the associated quadratic equation. The proof proceeds from the incidence-matrix identity, applies a four-square change of variables, uses rational diagonal elimination in the two congruence classes modulo four, and clears denominators to obtain integer solutions."
+license = "bsd"
+note = ""
+creation_note = """
+chatGPT 5.6 was used for most of it.
+
+
+
+
+
+
+
+"""
+
+[authors]
+
+[authors.feinstein]
+email = "feinstein_email"
+
+[contributors]
+
+[notify]
+feinstein = "feinstein_email"
+
+[history]
+
+[extra]
+
+[related]
+dois = []
+pubs = []

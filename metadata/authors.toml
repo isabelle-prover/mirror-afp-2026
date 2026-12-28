@@ -2233,6 +2233,22 @@ host = [
 
 [fan.homepages]
 
+[feinstein]
+name = "Craig Feinstein"
+
+[feinstein.emails]
+
+[feinstein.emails.feinstein_email]
+user = [
+  "cafeinst",
+]
+host = [
+  "msn",
+  "com",
+]
+
+[feinstein.homepages]
+
 [felgenhauer]
 name = "Bertram Felgenhauer"
 
