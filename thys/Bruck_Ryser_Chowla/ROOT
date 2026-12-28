@@ -1,0 +1,11 @@
+chapter AFP
+
+session Bruck_Ryser_Chowla = Fishers_Inequality +
+  options [timeout = 1800]
+  sessions
+    SumSquares
+    Pell
+  theories
+    Bruck_Ryser_Chowla
+  document_files
+    "root.tex"
