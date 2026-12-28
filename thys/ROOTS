@@ -527,6 +527,7 @@ Kraus_Maps
 Kruskal
 Kummer_Congruence
 Kuratowski_Closure_Complement
+Lengauer_Tarjan
 LL1_Parser
 LLL_Basis_Reduction
 LLL_Factorization

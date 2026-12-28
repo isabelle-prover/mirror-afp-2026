@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{isabelle,isabellesym}
+\usepackage{amssymb}
+\usepackage{pdfsetup}
+\urlstyle{rm}
+\isabellestyle{it}
+% Source lines wider than the text block are wrapped ragged-right.
+\let\ltisastyle\isastyle
+\renewcommand{\isastyle}{\ltisastyle\rightskip=0pt plus 1fil\relax}
+\let\ltisastyletext\isastyletext
+\renewcommand{\isastyletext}{\ltisastyletext\rightskip=0pt\relax}
+\let\ltisastyletxt\isastyletxt
+\renewcommand{\isastyletxt}{\ltisastyletxt\rightskip=0pt\relax}
+\hypersetup{
+  pdftitle={Correctness and Operation Counts of Simple Lengauer--Tarjan},
+  pdfauthor={Arthur Freitas Ramos; David Barros Hulak; Ruy J. G. B. de Queiroz}
+}
+\begin{document}
+\title{Correctness and Operation Counts of Simple Lengauer--Tarjan}
+\author{Arthur Freitas Ramos\\
+David Barros Hulak\\
+Ruy J. G. B. de Queiroz}
+\maketitle
+\begin{abstract}
+The simple Lengauer--Tarjan algorithm~\cite{LT1979} computes the immediate
+dominators of a flowgraph by a depth-first search followed by a link/eval
+computation with path compression. This entry verifies it for finite rooted
+graphs: the computed table contains exactly the immediate dominators of the
+vertices reachable from the root, and dominance coincides with ancestry in
+the computed tree. Self-loops, edges into the root and unreachable vertices
+are allowed. An imperative implementation on arrays refines the algorithm.
+It takes adjacency lists and a root that is a vertex, and requires every
+list to be duplicate-free and to contain only vertices; a verified wrapper
+establishes these conditions for arbitrary adjacency lists. For a graph with
+$m$ edges and $k$ reachable vertices, the functional numeric phase issues at
+most $m+k-1$ eval queries, and its path compressions rewrite at most
+$\lceil\log_2 k\rceil\,(m+2k)$ ancestor links. These operation counts are
+proved for the functional algorithm; the entry proves no running-time bound
+for the generated imperative code.
+\end{abstract}
+\tableofcontents
+\section*{Overview}
+{\sloppy
+\paragraph{Specification.}
+Graphs are graph records of the CAVA Automata
+Library~\cite{CAVA_Automata-AFP}, and paths are its relation paths.
+Dominance and immediate dominators are the notions of Verified Construction
+of Static Single Assignment Form~\cite{Formal_SSA-AFP}. Its entry graphs
+have no edge into the entry and no unreachable vertex. A Lengauer--Tarjan
+flowgraph may have both, so theory \texttt{LT\_Dominance} interprets the
+SSA locale for the reachable part of the graph without the edges into the
+root and proves that this changes neither dominance nor the paths that
+define it. Existence and uniqueness of immediate dominators and the
+shortest-path measure are then inherited.
+
+\paragraph{Depth-first search.}
+The search is an instance of the parameterized search of the DFS
+Framework~\cite{DFS_Framework-AFP}. Its only extension of the framework
+state is a list that records every discovered vertex together with its
+parent. The white-path theorem and the tree and timestamp invariants of the
+framework yield the semidominator theory of Lengauer and Tarjan. Preorder
+positions come from List Index~\cite{List-Index-AFP}.
+
+\paragraph{Algorithm.}
+The numeric phase is a functional program on the graph of depth-first
+numbers. The abstract algorithm \texttt{lt\_dominators} is a program of the
+nondeterminism monad of Refinement for Monadic
+Programs~\cite{Refine_Monadic-AFP}: it runs the search, selects predecessor
+lists of the numbered graph, runs the numeric phase and translates the
+result back. Theorem \texttt{lt\_dominators\_correct} states its
+correctness for every flowgraph.
+
+\paragraph{Implementation.}
+A program on adjacency lists refines the abstract algorithm. Its search is
+a data refinement of the tail-recursive implementation that the DFS
+Framework provides for every instance, and its numeric phase keeps five
+tables indexed by depth-first numbers. The Sepref tool of the Imperative
+Refinement Framework~\cite{Refine_Imperative_HOL-AFP} translates this
+program to Imperative HOL with arrays for all tables. The result is the
+Hoare triple \texttt{lt\_code\_correct} and executable code.
+
+\paragraph{Input contract.}
+The vertices of the executable program are the numbers below $n$, and the
+graph is an array of $n$ adjacency lists. Locale \texttt{lt\_input} states
+the contract of the generated code: the root is below $n$, every adjacency
+list is duplicate-free, and every successor is below $n$. The framework
+implementation iterates over successor sets, and the list-level search
+refines it step by step, which is why repeated entries are excluded. The
+function \texttt{lt\_dominators\_total\_code} accepts arbitrary lists. It
+first removes successors that are not vertices and repeated entries, and it
+returns the table without entries if the root is not a vertex; locale
+\texttt{lt\_list\_input} states its edge set and its correctness. The
+abstract theorem \texttt{lt\_dominators\_correct} does not depend on any of
+this.
+
+\paragraph{Operation counts.}
+Theory \texttt{LT\_Query\_Cost} defines two counters by recursion over the
+functional numeric phase: the eval queries, and the ancestor links that
+path compression rewrites. Theory \texttt{LT\_Compression\_Cost} bounds the
+second counter for a sequence of compressions with the interval dissection
+of Seidel and Sharir~\cite{SeidelSharir2003}. Theorem
+\texttt{lt\_operation\_counts} states both bounds in terms of the input
+graph. The bounds concern these counters only. The depth-first search, the
+construction of the predecessor lists, the final correction pass and the
+input normalization are not counted, and no theorem relates the counters to
+the running time of the list-level program or of the generated imperative
+code.
+
+\paragraph{Tests.}
+Theory \texttt{LT\_Impl} runs the exported code on named examples, among
+them the flowgraph of Figure~1 of Lengauer and Tarjan, and on every input
+within the contract with at most four vertices. The results are compared
+with a direct ML transcription of the definition of dominance. These are
+regression tests of the generated code and not theorems.\par}
+
+\input{session}
+\bibliographystyle{abbrv}
+\bibliography{root}
+\end{document}

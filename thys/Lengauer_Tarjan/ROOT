@@ -1,0 +1,37 @@
+chapter AFP
+
+session Lengauer_Tarjan = Refine_Imperative_HOL +
+  options [timeout = 600]
+  sessions
+    "HOL-Library"
+    "List-Index"
+    CAVA_Automata
+    DFS_Framework
+    Formal_SSA
+  theories
+    LT_Dominance
+    LT_Semidominator
+    LT_DFS_Semidominator
+    LT_Dominator_Semidominator
+    LT_Path_Min
+    LT_Algorithm
+    LT_Compression
+    LT_Scan_Semidominator
+    LT_Bucket_Semantics
+    LT_Idom_Correction
+    LT_Provisional_Idom
+    LT_Buckets
+    LT_DFS_Renaming
+    LT_DFS
+    LT_Correctness
+    LT_Invariants
+    LT_Refine_Numbered
+    LT_Refine_DFS
+    LT_Refine
+    LT_Impl
+    LT_Query_Cost
+    LT_Compression_Cost
+    LT_Run_Cost
+  document_files
+    "root.tex"
+    "root.bib"
