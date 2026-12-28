@@ -4,6 +4,14 @@
     <title>Computer science/Programming languages/Static analysis</title>
     <link>https://isa-afp.org/topics/computer-science/programming-languages/static-analysis/</link>
     <description>AFP entries in Static analysis</description><item>
+  <title>Correctness and Operation Counts of Simple Lengauer–Tarjan</title>
+  <link>https://isa-afp.org/entries/Lengauer_Tarjan.html</link>
+  <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+  <description>Correctness and Operation Counts of Simple Lengauer–Tarjan in the AFP</description>
+    <category>Computer science/Algorithms/Graph</category>
+    <category>Computer science/Programming languages/Static analysis</category>
+</item>
+<item>
   <title>Dynamic Pushdown Networks</title>
   <link>https://isa-afp.org/entries/Dynamic_Pushdown_Networks.html</link>
   <pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>

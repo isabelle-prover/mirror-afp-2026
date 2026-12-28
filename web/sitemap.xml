@@ -14,6 +14,9 @@
     <loc>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</loc>
     <lastmod>2026-12-22T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://isa-afp.org/entries/Lengauer_Tarjan.html</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://isa-afp.org/entries/Bounded_Integer_Kernels.html</loc>
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
@@ -17960,6 +17963,52 @@
     <loc>https://isa-afp.org/thys/LEM/LemExtraDefs.html</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/mollenkopf/</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Algorithm.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Bucket_Semantics.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Buckets.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Compression.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Compression_Cost.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Correctness.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_DFS.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_DFS_Renaming.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_DFS_Semidominator.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Dominance.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Dominator_Semidominator.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Idom_Correction.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Impl.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Invariants.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Path_Min.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Provisional_Idom.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Query_Cost.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Refine.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Refine_DFS.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Refine_Numbered.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Run_Cost.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Scan_Semidominator.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Lengauer_Tarjan/LT_Semidominator.html</loc>
   </url><url>
     <loc>https://isa-afp.org/authors/beringer/</loc>
   </url><url>

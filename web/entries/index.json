@@ -44,6 +44,33 @@
   "year": "2026"
  },
  {
+  "abstract": "We mechanize the simple Lengauer–Tarjan algorithm for computing immediate dominators in Isabelle/HOL. For valid rooted graphs represented by duplicate-free, in-range adjacency lists, the result gives exactly the immediate dominators of reachable vertices. The development instantiates the AFP DFS framework, reuses the CAVA graph representation and Formal_SSA dominance definitions, and derives an executable array implementation using Sepref. Separate theorems bound operation counts of the functional numeric algorithm; these are not runtime bounds for the generated imperative implementation.",
+  "authors": [
+   "Arthur Freitas Ramos",
+   "David Barros Hulak",
+   "Ruy Jose Guerra Barretto de Queiroz"
+  ],
+  "date": "2026-12-19",
+  "link": "../entries/Lengauer_Tarjan.html",
+  "permalink": "https://isa-afp.org/entries/Lengauer_Tarjan.html",
+  "related": [
+   {
+    "doi": "10.1145/357062.357071"
+   }
+  ],
+  "shortname": "Lengauer_Tarjan",
+  "title": "Correctness and Operation Counts of Simple Lengauer–Tarjan",
+  "topic_links": [
+   "../topics/computer-science/algorithms/graph/",
+   "../topics/computer-science/programming-languages/static-analysis/"
+  ],
+  "topics": [
+   "Computer science/Algorithms/Graph",
+   "Computer science/Programming languages/Static analysis"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "We prove that an underdetermined integer matrix has a nonzero integer kernel vector with explicitly bounded coordinates. One bound uses Hadamard's determinant estimate. A sharper pigeonhole argument gives a counting form of Siegel's lemma and the coordinate bound $(q\\max(1,B))^{p/(q-p)}$ for a $p\\times q$ matrix with entries bounded in absolute value by $B$, where $0\\lt p\\lt q$. We also retain a linear bound when the number of columns is at least twice the number of rows. The development uses the AFP entries Jordan Normal Form and Linear Inequalities. It was motivated by the integer-matrix theorem in Mathlib's NumberTheory/SiegelsLemma, due to Fabrizio Barroero, Laura Capuano, and Amos Turchet.",
   "authors": [
    "Lawrence C. Paulson"
