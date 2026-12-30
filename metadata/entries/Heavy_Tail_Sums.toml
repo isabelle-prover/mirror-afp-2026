@@ -1,0 +1,27 @@
+title = "Tails of Sums, Products and Random Sums of Regularly Varying Random Variables"
+date = 2026-11-06
+topics = [
+  "Mathematics/Probability theory",
+]
+abstract = "Building on the entries on regular variation and extreme value theory, we formalize the basic tail calculus of heavy-tailed random variables: the tail of a sum of independent regularly varying variables, Breiman's lemma for products, closure of the Fréchet domain of attraction, the big-jump principle, and a Pareto example showing that independence cannot be dropped. For a random number N of summands, independent of the sequence and with a moment of order 1+α+δ, we prove that P(S_N > x) is asymptotic to E[N] P(X > x), in particular for geometric N. Finally, assuming the Pollaczek-Khinchine representation of the stationary waiting time as a geometric sum, we derive its classical tail asymptotics for regularly varying service times; the queue itself is not constructed."
+license = "bsd"
+note = ""
+creation_note = "The Isabelle proofs and the text of the document were developed with the assistance of generative AI systems; the author checked them."
+
+[authors]
+
+[authors.marin]
+email = "marin_email"
+
+[contributors]
+
+[notify]
+marin = "marin_email"
+
+[history]
+
+[extra]
+
+[related]
+dois = []
+pubs = []

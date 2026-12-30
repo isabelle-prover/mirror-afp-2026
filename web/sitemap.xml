@@ -62,6 +62,9 @@
     <loc>https://isa-afp.org/entries/Chvatal_Tree_Ramsey.html</loc>
     <lastmod>2026-11-06T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://isa-afp.org/entries/Heavy_Tail_Sums.html</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://isa-afp.org/entries/Inherent_Ambiguity_Ogden.html</loc>
     <lastmod>2026-11-02T00:00:00+00:00</lastmod>
   </url><url>
@@ -12290,6 +12293,16 @@
     <loc>https://isa-afp.org/thys/Heard_Of/UvDefs.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Heard_Of/UvProof.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Heavy_Tail_Sums/Breiman_Lemma.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Heavy_Tail_Sums/Heavy_Tail_Examples.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Heavy_Tail_Sums/Heavy_Tail_Relations.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Heavy_Tail_Sums/Random_Sums.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Heavy_Tail_Sums/Regular_Variation_Sums.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Height_Balanced_Tree_Bounds/HBT_Bounds.html</loc>
   </url><url>

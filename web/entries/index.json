@@ -436,6 +436,25 @@
   "year": "2026"
  },
  {
+  "abstract": "Building on the entries on regular variation and extreme value theory, we formalize the basic tail calculus of heavy-tailed random variables: the tail of a sum of independent regularly varying variables, Breiman's lemma for products, closure of the Fréchet domain of attraction, the big-jump principle, and a Pareto example showing that independence cannot be dropped. For a random number N of summands, independent of the sequence and with a moment of order 1+α+δ, we prove that P(S_N \u003e x) is asymptotic to E[N] P(X \u003e x), in particular for geometric N. Finally, assuming the Pollaczek-Khinchine representation of the stationary waiting time as a geometric sum, we derive its classical tail asymptotics for regularly varying service times; the queue itself is not constructed.",
+  "authors": [
+   "Carles Marín"
+  ],
+  "date": "2026-11-06",
+  "link": "../entries/Heavy_Tail_Sums.html",
+  "permalink": "https://isa-afp.org/entries/Heavy_Tail_Sums.html",
+  "related": [],
+  "shortname": "Heavy_Tail_Sums",
+  "title": "Tails of Sums, Products and Random Sums of Regularly Varying Random Variables",
+  "topic_links": [
+   "../topics/mathematics/probability-theory/"
+  ],
+  "topics": [
+   "Mathematics/Probability theory"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "This is a formalization of Ogden’s proof that the language $L = \\{a^i b^j c^k \\mid i = j \\lor j= k\\}$ is inherently ambiguous: for every context free grammar that generates $L$ there is a word in $L$ that has two different parse trees. The formalization roughly follows Ogden’s proof but works on the level of parse trees throughout.",
   "authors": [
    "Tobias Nipkow"
