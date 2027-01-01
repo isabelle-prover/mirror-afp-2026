@@ -1,0 +1,22 @@
+chapter AFP
+
+session Profinite_Groups = HOL +
+  options [timeout = 1800]
+  sessions "HOL-Analysis" "HOL-New_Algebra"
+  theories
+    Carrier_Topological_Group
+    Finite_Discrete_Groups
+    Topological_Inverse_Limits
+    Inverse_Systems
+    Inverse_Limit_Topology
+    Profinite_Groups
+    Quotient_Topology
+    Open_Normal_Subgroups
+    Finite_Quotients
+    Canonical_Finite_Quotient_System
+    Profinite_Representation_Theorem
+    Profinite_Group_Constructions
+    Boolean_Sequence_Group
+  document_files
+    "root.tex"
+    "root.bib"

@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{isabelle,isabellesym}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{url}
+\isabellestyle{it}
+\begin{document}
+\title{Profinite Groups and Finite-Quotient Limits}
+\author{Arthur Freitas Ramos \and David Barros Hulak \and Ruy J. G. B. de Queiroz}
+
+\maketitle
+
+\begin{abstract}
+Every compact Hausdorff topological group whose identity neighbourhoods contain
+open normal subgroups of finite index is topologically isomorphic to the inverse
+limit of its finite quotients. The development establishes the universal
+property of inverse limits in arbitrary topological spaces, with no algebraic
+hypotheses, and specializes it to topological groups. It also shows closure of
+this class of groups under products,
+closed subgroups, and quotients by closed normal subgroups. As an application,
+the infinite product of two-element groups has finite quotients given by
+truncating sequences. The truncation kernels form a neighbourhood basis at the
+identity, and the finite quotients separate distinct sequences.
+\end{abstract}
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction}
+The finite-quotient representation follows the standard construction in
+\cite{RibesZalesskii2010}. Groups are represented by explicit carriers,
+multiplication and units using HOL-New\_Algebra, including its indexed group
+product. A native topological-group layer provides the subgroup and quotient
+results needed here, adapting arguments from \cite{Topological-Groups-AFP}.
+Quotients consistently use right cosets. Homomorphisms are normalized by
+restriction when passed to the new algebra interface, without adding conditions
+on their values outside their source carriers.
+
+The inverse-limit universal property is proved before the group-specific
+construction. In a product of topological spaces, compatible tuples form a
+subspace. A continuous compatible cone determines a map into that
+subspace, and the coordinate projections determine the map on its source
+topspace. Maps restricted to their source topspace have literal uniqueness.
+The argument does not require group operations, nonempty factors, a
+nonempty or directed set of indices, compactness or separation axioms.
+The group-specific limit carrier and topology are then identified with
+this topological construction.
+
+The structural definition uses compactness, Hausdorffness and an open-normal
+finite-index neighbourhood basis. The converse characterization starting from
+total disconnectedness is not part of this development.
+
+In the application, the factors are Boolean with exclusive-or as the group
+operation. Restriction to the first $n$ coordinates is a quotient onto a
+discrete group of order $2^n$. Any basic product neighbourhood constrains
+only finitely many coordinates, so its constraints are all included in some
+initial segment.
+
+\paragraph{Proof engineering.} AI assistance was used for proof engineering. The final definitions,
+statements, and proofs are checked by Isabelle.
+
+\input{session}
+\bibliographystyle{abbrv}
+\bibliography{root}
+\end{document}
