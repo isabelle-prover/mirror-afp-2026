@@ -3,10 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://isa-afp.org/entries/index.json</loc>
-    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/</loc>
-    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://isa-afp.org/entries/Profinite_Groups.html</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://isa-afp.org/entries/Bruck_Ryser_Chowla.html</loc>
     <lastmod>2026-12-27T00:00:00+00:00</lastmod>
@@ -22051,6 +22054,32 @@
     <loc>https://isa-afp.org/thys/ProcessComposition/ResTerm.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/ProcessComposition/Util.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Boolean_Sequence_Group.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Canonical_Finite_Quotient_System.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Carrier_Topological_Group.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Finite_Discrete_Groups.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Finite_Quotients.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Inverse_Limit_Topology.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Inverse_Systems.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Open_Normal_Subgroups.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Profinite_Group_Constructions.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Profinite_Groups.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Profinite_Representation_Theorem.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Quotient_Topology.html</loc>
+  </url><url>
+    <loc>https://isa-afp.org/thys/Profinite_Groups/Topological_Inverse_Limits.html</loc>
   </url><url>
     <loc>https://isa-afp.org/thys/Prog_Prove/Basics.html</loc>
   </url><url>

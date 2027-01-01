@@ -1,0 +1,38 @@
+title = "Profinite Groups and Finite-Quotient Limits"
+date = 2026-12-31
+topics = [
+  "Mathematics/Algebra",
+  "Mathematics/Topology",
+]
+abstract = "Every compact Hausdorff topological group whose identity neighbourhoods contain open normal subgroups of finite index is topologically isomorphic to the inverse limit of its finite quotients. The development establishes the universal property of inverse limits in arbitrary topological spaces, with no algebraic hypotheses, and specializes it to topological groups. It also shows closure of this class of groups under products, closed subgroups, and quotients by closed normal subgroups. As an application, the infinite product of two-element groups has finite quotients given by truncating sequences. The truncation kernels form a neighbourhood basis at the identity, and the finite quotients separate distinct sequences."
+license = "bsd"
+note = ""
+creation_note = "AI assistance was used for proof engineering. The final definitions, statements, and proofs are checked by Isabelle."
+
+[authors]
+
+[authors.ramos]
+email = "ramos_email"
+
+[authors.hulak]
+email = "hulak_email"
+
+[authors.queiroz]
+email = "queiroz_email"
+
+[contributors]
+
+[notify]
+ramos = "ramos_email"
+hulak = "hulak_email"
+queiroz = "queiroz_email"
+
+[history]
+
+[extra]
+
+[related]
+dois = [
+  "10.1007/978-3-642-01642-4",
+]
+pubs = []

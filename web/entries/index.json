@@ -1,5 +1,32 @@
 [
  {
+  "abstract": "Every compact Hausdorff topological group whose identity neighbourhoods contain open normal subgroups of finite index is topologically isomorphic to the inverse limit of its finite quotients. The development establishes the universal property of inverse limits in arbitrary topological spaces, with no algebraic hypotheses, and specializes it to topological groups. It also shows closure of this class of groups under products, closed subgroups, and quotients by closed normal subgroups. As an application, the infinite product of two-element groups has finite quotients given by truncating sequences. The truncation kernels form a neighbourhood basis at the identity, and the finite quotients separate distinct sequences.",
+  "authors": [
+   "Arthur Freitas Ramos",
+   "David Barros Hulak",
+   "Ruy Jose Guerra Barretto de Queiroz"
+  ],
+  "date": "2026-12-31",
+  "link": "../entries/Profinite_Groups.html",
+  "permalink": "https://isa-afp.org/entries/Profinite_Groups.html",
+  "related": [
+   {
+    "doi": "10.1007/978-3-642-01642-4"
+   }
+  ],
+  "shortname": "Profinite_Groups",
+  "title": "Profinite Groups and Finite-Quotient Limits",
+  "topic_links": [
+   "../topics/mathematics/algebra/",
+   "../topics/mathematics/topology/"
+  ],
+  "topics": [
+   "Mathematics/Algebra",
+   "Mathematics/Topology"
+  ],
+  "year": "2026"
+ },
+ {
   "abstract": "This entry formalizes the Bruck--Ryser--Chowla theorem for symmetric balanced incomplete block designs. For even order, it proves that the difference between the block size and the index is a perfect square. For odd order, it establishes the existence of a nontrivial integral solution to the associated quadratic equation. The proof proceeds from the incidence-matrix identity, applies a four-square change of variables, uses rational diagonal elimination in the two congruence classes modulo four, and clears denominators to obtain integer solutions.",
   "authors": [
    "Craig Feinstein"

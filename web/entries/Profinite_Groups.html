@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profinite Groups and Finite-Quotient Limits - Archive of Formal Proofs</title>
+    <meta name="description" content="Profinite Groups and Finite-Quotient Limits in the Archive of Formal Proofs">
+    <meta property="og:description" content="Profinite Groups and Finite-Quotient Limits in the Archive of Formal Proofs">
+    <meta property="og:title" content="Profinite Groups and Finite-Quotient Limits">
+    <meta property="og:url" content="https://isa-afp.org/entries/Profinite_Groups.html">
+    <meta property="og:image" content="https://isa-afp.org/images/afp.png">
+    <meta property="og:type" content="article">
+  <link rel="stylesheet" type="text/css" href="../css/front.min.css">
+  <link rel="icon" href="../images/favicon.ico" type="image/icon">
+    
+    <script>
+      MathJax = {
+        tex: {
+          inlineMath: [["$", "$"], ["\\(", "\\)"]]
+        },
+        processEscapes: true,
+        svg: {
+          fontCache: "global"
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="../js/mathjax/es5/tex-mml-chtml.js">
+    </script>
+
+  <script src="../js/library.js"></script>
+  <script src="../js/flexsearch.bundle.js"></script>
+  <script src="../js/search-autocomplete.js"></script>
+    <script src="../js/obfuscate.js"></script>
+    <script src="../js/entries.js"></script>
+</head>
+
+  <body class="mathjax_ignore">
+    <aside><div id="menu-toggle">
+  <input id="toggle" type="checkbox">
+  <label for="toggle">
+    <span>menu</span>
+    <img src="../images/menu.svg" alt="Menu">
+  </label>
+  <a href="../" class="logo-link">
+    <img src="../images/afp.png" alt="Logo of the Archive of Formal Proofs" class="logo">
+  </a>
+  <nav id="menu">
+    <div>
+      <a href="../" class="logo-link">
+        <img src="../images/afp.png" alt="Logo of the Archive of Formal Proofs" class="logo">
+      </a>
+      <ul>
+          <li >
+            <a href="../">Home</a>
+          </li>
+          <li >
+            <a href="../topics/">Topics</a>
+          </li>
+          <li >
+            <a href="../download/">Download</a>
+          </li>
+          <li >
+            <a href="../help/">Help</a>
+          </li>
+          <li >
+            <a href="../submission/">Submission</a>
+          </li>
+          <li >
+            <a href="../statistics/">Statistics</a>
+          </li>
+          <li >
+            <a href="../about/">About</a>
+          </li>
+      </ul>
+    </div>
+  </nav>
+</div>
+    </aside>
+
+    <div class="content entries"><header>
+    <form autocomplete="off" action="../search/">
+      <div class="form-container">
+        <input id="search-input" name="s" type="search" size="31" maxlength="255" value=""
+               aria-label="Search the AFP" list="autocomplete"><button id="search-button" type="submit">
+          <img src="../images/search.svg" alt="Search">
+        </button>
+        <datalist id="autocomplete"></datalist>
+      </div>
+    </form>
+  <h1>
+    <span class='first'>P</span>rofinite <span class='first'>G</span>roups and <span class='first'>F</span>inite-<span class='first'>Q</span>uotient <span class='first'>L</span>imits
+  </h1>
+  <div>
+      <p><a href="../authors/ramos/">Arthur Freitas Ramos</a> <a class="obfuscated" data="eyJ1c2VyIjpbImFyZnJlaXRhIl0sImhvc3QiOlsibWljcm9zb2Z0IiwiY29tIl19">📧</a>, <a href="../authors/hulak/">David Barros Hulak</a> <a class="obfuscated" data="eyJ1c2VyIjpbImRiaHVsYWsiXSwiaG9zdCI6WyJnbWFpbCIsImNvbSJdfQ==">📧</a> and <a href="../authors/queiroz/">Ruy Jose Guerra Barretto de Queiroz</a> <a class="obfuscated" data="eyJ1c2VyIjpbInJ1eSJdLCJob3N0IjpbImNpbiIsInVmcGUiLCJiciJdfQ==">📧</a>
+      </p>
+      <p class="date">December 31, 2026</p>
+  </div>
+</header>
+      <div>
+  <main>
+
+    <h3>Abstract</h3>
+    <div class="abstract mathjax_process">Every compact Hausdorff topological group whose identity neighbourhoods contain open normal subgroups of finite index is topologically isomorphic to the inverse limit of its finite quotients. The development establishes the universal property of inverse limits in arbitrary topological spaces, with no algebraic hypotheses, and specializes it to topological groups. It also shows closure of this class of groups under products, closed subgroups, and quotients by closed normal subgroups. As an application, the infinite product of two-element groups has finite quotients given by truncating sequences. The truncation kernels form a neighbourhood basis at the identity, and the finite quotients separate distinct sequences.</div>
+
+    <h3>License</h3>
+    <div>
+        <a href="https://isa-afp.org/LICENSE">BSD License</a>
+    </div>
+      <h3>Note</h3>
+      <p><em>AI assistance was used for proof engineering. The final definitions, statements, and proofs are checked by Isabelle.</em></p>
+      <h3>Topics</h3>
+      <ul>
+          <li><a href="../topics/mathematics/algebra/">Mathematics/Algebra</a></li>
+          <li><a href="../topics/mathematics/topology/">Mathematics/Topology</a></li>
+      </ul>
+      <h3>Related publications</h3>
+      <ul>
+        <li>Ribes, L., & Zalesskii, P. (2010). Profinite Groups (, Ed.). Springer Berlin Heidelberg. <a href="https://doi.org/10.1007/978-3-642-01642-4">https://doi.org/10.1007/978-3-642-01642-4</a>
+</li>
+      </ul>
+      <h3>Session Profinite_Groups</h3>
+      <ul>
+          <li><a href="../thys/Profinite_Groups/Carrier_Topological_Group.html">Carrier_Topological_Group</a></li>
+          <li><a href="../thys/Profinite_Groups/Finite_Discrete_Groups.html">Finite_Discrete_Groups</a></li>
+          <li><a href="../thys/Profinite_Groups/Topological_Inverse_Limits.html">Topological_Inverse_Limits</a></li>
+          <li><a href="../thys/Profinite_Groups/Inverse_Systems.html">Inverse_Systems</a></li>
+          <li><a href="../thys/Profinite_Groups/Inverse_Limit_Topology.html">Inverse_Limit_Topology</a></li>
+          <li><a href="../thys/Profinite_Groups/Profinite_Groups.html">Profinite_Groups</a></li>
+          <li><a href="../thys/Profinite_Groups/Quotient_Topology.html">Quotient_Topology</a></li>
+          <li><a href="../thys/Profinite_Groups/Open_Normal_Subgroups.html">Open_Normal_Subgroups</a></li>
+          <li><a href="../thys/Profinite_Groups/Finite_Quotients.html">Finite_Quotients</a></li>
+          <li><a href="../thys/Profinite_Groups/Canonical_Finite_Quotient_System.html">Canonical_Finite_Quotient_System</a></li>
+          <li><a href="../thys/Profinite_Groups/Profinite_Representation_Theorem.html">Profinite_Representation_Theorem</a></li>
+          <li><a href="../thys/Profinite_Groups/Profinite_Group_Constructions.html">Profinite_Group_Constructions</a></li>
+          <li><a href="../thys/Profinite_Groups/Boolean_Sequence_Group.html">Boolean_Sequence_Group</a></li>
+      </ul>
+
+    <div class="flex-wrap">
+    </div>
+  </main>
+
+  <nav class="links">
+    <a class="popup-button" href="#cite-popup">Cite</a>
+    <a class="popup-button" href="#download-popup">Download</a>
+    <h4>PDFs</h4>
+    <a href="https://isa-afp.org/browser_info/current/AFP/Profinite_Groups/outline.pdf">Proof outline</a>
+    <a href="https://isa-afp.org/browser_info/current/AFP/Profinite_Groups/document.pdf">Proof document</a>
+    <a href="https://isa-afp.org/browser_info/current/AFP/Profinite_Groups/session_graph.pdf">Dependencies</a>
+  </nav>
+
+  <div id="cite-popup" class="overlay">
+    <a class="cancel" href="#"></a>
+    <div class="popup">
+      <h2>Cite</h2>
+      <a class="close" href="#">&times;</a>
+      <div>
+        <p style="display:none;" id="bibtex-filename">Profinite_Groups-AFP</p>
+        <pre id="copy-text">@article{Profinite_Groups-AFP,
+  author  = {Arthur Freitas Ramos and David Barros Hulak and Ruy Jose Guerra Barretto de Queiroz},
+  title   = {Profinite Groups and Finite-Quotient Limits},
+  journal = {Archive of Formal Proofs},
+  month   = {December},
+  year    = {2026},
+  note    = {\url{https://isa-afp.org/entries/Profinite_Groups.html},
+             Formal proof development},
+  ISSN    = {2150-914x},
+}</pre>
+        <button id="copy-bibtex">Copy</button> <a id="download-bibtex">Download</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="download-popup" class="overlay">
+    <a class="cancel" href="#"></a>
+    <div class="popup">
+      <h2>Download</h2>
+      <a class="close" href="#">&times;</a>
+      <a href="https://isa-afp.org/release/afp-Profinite_Groups-current.tar.gz" download>
+        Download latest</a>
+    </div>
+  </div>
+      </div>
+    </div>
+  </body>
+</html>
